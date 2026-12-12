@@ -1,0 +1,20 @@
+# Roblox
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl.bak
+*.rbxlx.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Rojo
+sourcemap.json
+
+# Local notes
+notes/
+*.local.md
